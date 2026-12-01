@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T19:10:28+00:00",
+ "generated_at": "2026-12-01T00:00:56+00:00",
  "markets": {
   "states": [
    "New York",
@@ -96,10 +96,10 @@
    "geography": "NY / NJ / CT",
    "cadence": "weekly (aggregated from per-sample)",
    "note": "Population-weighted mean concentration. Replaces defunct Biobot feed.",
-   "rows": 220,
+   "rows": 221,
    "ok": true,
    "first": "2022-08-29",
-   "last": "2026-11-09"
+   "last": "2026-11-16"
   },
   "ww_flu": {
    "source": "CDC NWSS Wastewater -- Influenza A",
@@ -107,10 +107,10 @@
    "geography": "NY / NJ / CT",
    "cadence": "weekly (aggregated from per-sample)",
    "note": "Population-weighted mean concentration. Replaces defunct Biobot feed.",
-   "rows": 198,
+   "rows": 199,
    "ok": true,
    "first": "2023-01-30",
-   "last": "2026-11-09"
+   "last": "2026-11-16"
   }
  }
 }
