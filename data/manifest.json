@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T17:40:34+00:00",
+ "generated_at": "2026-12-25T17:40:07+00:00",
  "markets": {
   "states": [
    "New York",
@@ -19,10 +19,10 @@
    "geography": "United States only (no state breakout exists)",
    "cadence": "weekly",
    "note": "Primary pediatric volume proxy. Age bands <1/1-4/5-17.",
-   "rows": 220,
+   "rows": 221,
    "ok": true,
    "first": "2022-10-01",
-   "last": "2026-12-12"
+   "last": "2026-12-19"
   },
   "ed_state": {
    "source": "CDC NSSP ED Respiratory Daily",
@@ -63,10 +63,10 @@
    "geography": "NY / NJ / CT",
    "cadence": "weekly",
    "note": "Categorical activity level.",
-   "rows": 63,
+   "rows": 64,
    "ok": true,
    "first": "2025-10-04",
-   "last": "2026-12-12"
+   "last": "2026-12-19"
   },
   "respnet": {
    "source": "CDC RESP-NET (FluSurv/COVID/RSV-NET)",
@@ -74,10 +74,10 @@
    "geography": "Overall (network catchment)",
    "cadence": "weekly",
    "note": "Pediatric hospitalization rates per 100k. Severity denominator.",
-   "rows": 407,
+   "rows": 408,
    "ok": true,
    "first": "2018-10-06",
-   "last": "2026-12-12"
+   "last": "2026-12-19"
   },
   "igas": {
    "source": "CDC ABCs Group A Streptococcus",
